@@ -1,0 +1,41 @@
+﻿sku,name,brand,category,price,old_price,stock,rating,weight_g,url
+CG-001,Oakpath Ridge Tent,Oakpath,Tents,124.95,,35,,1030,/product/cg-001.html
+CG-002,Kestrel Ridge Tent,Kestrel,Tents,267.95,,29,4.4,440,/product/cg-002.html
+CG-003,Kestrel Dome Tent,Kestrel,Tents,138.95,,56,4.0,1510,/product/cg-003.html
+CG-004,Oakpath Dome Tent,Oakpath,Tents,258.0,322.5,0,,1530,/product/cg-004.html
+CG-005,Oakpath Tarp Shelter,Oakpath,Tents,224.0,,33,3.2,2760,/product/cg-005.html
+CG-006,Fjordline Tarp Shelter,Fjordline,Tents,205.95,,57,4.8,2940,/product/cg-006.html
+CG-007,Fjordline Tunnel Tent,Fjordline,Tents,,,0,3.8,1060,/product/cg-007.html
+CG-008,Lowtide Tunnel Tent,Lowtide,Tents,209.95,,23,4.0,1650,/product/cg-008.html
+CG-009,Lowtide Down Sleeping Bag,Lowtide,Sleeping,30.95,,8,3.6,2850,/product/cg-009.html
+CG-010,Fjordline Down Sleeping Bag,Fjordline,Sleeping,75.95,,56,4.1,2550,/product/cg-010.html
+CG-011,Fjordline Summer Sleeping Bag,Fjordline,Sleeping,35.95,,33,4.1,2540,/product/cg-011.html
+CG-012,Kestrel Summer Sleeping Bag,Kestrel,Sleeping,57.95,,11,3.5,1710,/product/cg-012.html
+CG-013,Kestrel Foam Mat,Kestrel,Sleeping,41.95,,52,4.4,1960,/product/cg-013.html
+CG-014,Lowtide Foam Mat,Lowtide,Sleeping,84.0,,47,4.1,1460,/product/cg-014.html
+CG-015,Fjordline Air Mat,Fjordline,Sleeping,38.0,47.5,5,,130,/product/cg-015.html
+CG-016,Kestrel Air Mat,Kestrel,Sleeping,70.95,88.69,27,3.4,780,/product/cg-016.html
+CG-017,Lowtide Camp Pillow,Lowtide,Sleeping,86.0,,8,3.4,2630,/product/cg-017.html
+CG-018,Fjordline Camp Pillow,Fjordline,Sleeping,92.0,,2,4.1,1560,/product/cg-018.html
+CG-019,Kestrel Gas Stove,Kestrel,Cooking,31.95,39.94,49,3.6,500,/product/cg-019.html
+CG-020,Oakpath Gas Stove,Oakpath,Cooking,32.0,,34,4.6,2860,/product/cg-020.html
+CG-021,Lowtide Steel Pot Set,Lowtide,Cooking,25.0,31.25,0,3.5,1370,/product/cg-021.html
+CG-022,Oakpath Steel Pot Set,Oakpath,Cooking,22.0,,37,4.5,1220,/product/cg-022.html
+CG-023,Fjordline Enamel Mug,Fjordline,Cooking,19.0,,0,,2040,/product/cg-023.html
+CG-024,Oakpath Enamel Mug,Oakpath,Cooking,24.95,31.19,51,3.5,2050,/product/cg-024.html
+CG-025,Fjordline Folding Kettle,Fjordline,Cooking,31.0,,55,3.7,2040,/product/cg-025.html
+CG-026,Kestrel Folding Kettle,Kestrel,Cooking,43.95,,25,4.0,2120,/product/cg-026.html
+CG-027,Fjordline Spork Pack,Fjordline,Cooking,40.0,,7,3.9,2520,/product/cg-027.html
+CG-028,Oakpath Spork Pack,Oakpath,Cooking,,,52,4.1,830,/product/cg-028.html
+CG-029,Fjordline Head Torch,Fjordline,Light,40.95,,51,,2340,/product/cg-029.html
+CG-030,Oakpath Head Torch,Oakpath,Light,25.95,32.44,28,4.0,1280,/product/cg-030.html
+CG-031,Lowtide Camp Lantern,Lowtide,Light,12.0,,53,3.8,1630,/product/cg-031.html
+CG-032,Oakpath Camp Lantern,Oakpath,Light,35.0,,0,,1370,/product/cg-032.html
+CG-033,Lowtide Clip Light,Lowtide,Light,38.95,,28,4.2,1510,/product/cg-033.html
+CG-034,Kestrel Clip Light,Kestrel,Light,29.95,,2,3.4,2710,/product/cg-034.html
+CG-035,Oakpath Day Pack 20 L,Oakpath,Bags,105.95,132.44,21,3.4,2690,/product/cg-035.html
+CG-036,Fjordline Day Pack 20 L,Fjordline,Bags,90.95,,39,4.2,530,/product/cg-036.html
+CG-037,Kestrel Trail Pack 45 L,Kestrel,Bags,118.0,,47,4.9,1650,/product/cg-037.html
+CG-038,Oakpath Trail Pack 45 L,Oakpath,Bags,46.0,,23,3.7,1740,/product/cg-038.html
+CG-039,Fjordline Dry Bag 10 L,Fjordline,Bags,48.0,,55,4.8,2600,/product/cg-039.html
+CG-040,Oakpath Dry Bag 10 L,Oakpath,Bags,89.95,,56,3.5,2800,/product/cg-040.html
