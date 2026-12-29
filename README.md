@@ -36,4 +36,4 @@ python -m unittest
 <img src="images/3_excel_summary.png" alt="Excel summary">
 
 ---
-Made by Mahmudul Alam, Data, Excel & Automation Specialist | Web Developer. More samples: [portfolio](https://github.com/Chand-01/portfolio)
+Made by Mahmudul Alam, Data, Excel & Automation Specialist | Web Developer. More samples: [portfolio](https://github.com/mahmudul-data/portfolio)
